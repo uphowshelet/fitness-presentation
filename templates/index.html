@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Набор мышечной массы | Руководство</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        function openTab(event, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tabcontent");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+            tablinks = document.getElementsByClassName("tablinks");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+            document.getElementById(tabName).style.display = "block";
+            event.currentTarget.className += " active";
+        }
+        // Открываем первую вкладку при загрузке
+        document.addEventListener("DOMContentLoaded", function() {
+            document.getElementsByClassName("tablinks")[0].click();
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>MassUpMaBoy</h1>
+            </div>
+        </header>
+
+        <div class="tabs-container">
+            <div class="tabs">
+                <button class="tablinks" onclick="openTab(event, 'intro')">
+                    Введение
+                </button>
+                <button class="tablinks" onclick="openTab(event, 'nutrition')">
+                    Питание
+                </button>
+                <button class="tablinks" onclick="openTab(event, 'training')">
+                    Тренировки
+                </button>
+                <button class="tablinks" onclick="openTab(event, 'recovery')">
+                    Восстановление
+                </button>
+                <button class="tablinks" onclick="openTab(event, 'supplements')">
+                    Дополнительно
+                </button>
+            </div>
+        </div>
+
+        <!-- Вкладка Введение -->
+        <div id="intro" class="tabcontent">
+            <div class="tab-header">
+                <h2>Введение</h2>
+            </div>
+            <div class="content-card">
+                <div class="text-content">
+                    <h3>Как же набрать мышечную массу?</h3>
+                    <p>Чтобы набрать мышечную массу человеку нужно соблюдать определённый план питания,тренировок и восстановления, при этом нужно набраться терпения, так как набор мышечный массы далеко не быстрый процесс.</p>
+                </div>
+                <!-- 
+                Для добавления изображения в эту вкладку:
+                1. Поместите файл в папку static/images/
+                2. Укажите имя файла в src ниже
+                3. Пример: <img src="/static/images/intro.png" alt="Набор массы">
+                -->
+                
+            </div>
+        </div>
+
+        <!-- Вкладка Питание -->
+        <div id="nutrition" class="tabcontent">
+            <div class="tab-header">
+                <h2>Питание</h2>
+            </div>
+            <div class="content-card">
+                <div class="text-content">
+                    <p>Питание-одно из самых главных вещей в посторение красивого тела, без качественного питания вы нарастите себе только жир или же наоборот станете ещё более худым чем до этого. Без правильного питания можно забыть о рельефном теле. </p>
+                    
+                    <div class="formula-section">
+                        <p>Еда у нас делится на белки жиры и углеводы, скоращёно БЖУ. Для набора мышечной массы есть простая формула БЖУ- 2-2.5 грамм белка*на свой вес, 0.8-1 грамм жира*на свой вес и 5 грамм углеводов*на свой вес.</p>
+                    </div>
+                    
+        
+                </div>
+                <!-- 
+                Для добавления изображения в эту вкладку:
+                <img src="/static/images/nutrition.png" alt="Питание" class="tab-image">
+                -->
+                <div class="image-placeholder">
+                    <img src="/static/images/nutrition.png" alt="Правильное питание" class="tab-image">
+                    <img src="/static/images/jir.png" alt="Правильное питание" class="tab-image">
+                    <img src="/static/images/uglev.png" alt="Правильное питание" class="tab-image">
+                </div>
+            </div>
+        </div>
+
+        <!-- Вкладка Тренировки -->
+        <div id="training" class="tabcontent">
+            <div class="tab-header">
+                <h2>Тренировки</h2>
+            </div>
+            <div class="content-card">
+                <div class="text-content">
+                    <p>Тренировки отнюдь не самая главная вещь для набора мышц, но без тренировок у вас ничего не получится. И так, если вы новичёк или уже бывали когда-то в тренажорном зале, то я советую вам тренироватся по программе фулбади, т.е тренировать всё тело за одну тренировку 3 раза в неделю. Но тренируя всё тело 3 раза в неделю нельзя доходить до мышечного отказа, так как мышци не будут успевать восстанавливаться к следуйщей тренировке. Также могу посоветовать вам сплит верх-низ, т.е это когда вы тренируйте весь верх или низ за одну тренировку, я также советую вам тренироваться 3-4 раза в неделю чередуя верх тела и низ, а также я не советую вам тренироваться до мышечного отказа. Ну и если вы далеко не новичёк то можете попробовать классический сплит, т.е это когда вы тренируйте 1-2 мычненые группы за тренировку, также советую вам ходить 3-4 раза в неделю в зал и именно в этом тренировочном плане я советую вам тренироваться до мышечного отказа, так стимул к росту будет больше.</p>
+                    
+
+                </div>
+                <!-- 
+                Для добавления изображения в эту вкладку:
+                <img src="/static/images/training.png" alt="Тренировки" class="tab-image">
+                -->
+                <div class="image-placeholder">
+                    <img src="/static/images/fullbody.png" alt="Тренировки в зале" class="tab-image">
+                    <img src="/static/images/verhniz.png" alt="Тренировки в зале" class="tab-image">
+                    <img src="/static/images/split.png" alt="Тренировки в зале" class="tab-image">
+                </div>
+            </div>
+        </div>
+
+        <!-- Вкладка Восстановление -->
+        <div id="recovery" class="tabcontent">
+            <div class="tab-header">
+                <h2>Восстановление</h2>
+            </div>
+            <div class="content-card">
+                <div class="text-content">
+                    <p>Восстановление также является важным оспектом без которого у вас ничего не выйдет. К восстановление относится отдых между подходами, сон, а также исключение лишнего стресса в жизни. Сон является важнейшим фактором, спать нужно от 7 до 10 часов. Также нужно относится ко всему с холодной голово и не стрессовать по пустякам. Отдых между подходами на тренеровке также очень важен. Отдыхать между подходами нужно от 3 до 5 минут, так вы успейте восстановиться и быть готовым к следующему подходу.</p>
+                    
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Вкладка Полезные ископаемые -->
+        <div id="supplements" class="tabcontent">
+            <div class="tab-header">
+                <h2>Нерудные полезные ископаемые</h2>
+            </div>
+            <div class="content-card">
+                <div class="text-content">
+                    <p>Если вы ходите больше года в тренажорный зал я советую вам пить витами, а также другие и биологические активыне добавки(спортпит/БАД). Из спортпита я вам советую принимать креатин, протеин, а также рыбий жир, но нужно понимать, если у вас проблемы с почками то вам их противопоказанно принимать.</p>
+                    
+                    <div class="supplements-list">
+                        
+                        <div class="supplement-item">
+                            <p><strong>Кретин</strong> нужно принимать по 5 грамм в день каждый день</p>
+                        </div>
+                        
+                        <div class="supplement-item">
+                            <p><strong>Протеин</strong> нужно пнринимать только в том случае, если у вы не смогли добрать норму белка за день</p>
+                        </div>
+                        
+                        <div class="supplement-item">
+                            <p><strong>Рыбий жир</strong> я советую употреблять на постоянной основе, так как он очень полезен для ваших связок и суставов.</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                <!-- 
+                Для добавления изображения в эту вкладку:
+                <img src="/static/images/supplements.png" alt="Спортивные добавки" class="tab-image">
+                -->
+                <div class="image-placeholder">
+                    <img src="/static/images/intro.png" alt="Набор мышечной массы" class="tab-image">
+                    <img src="/static/images/protein.png" alt="Набор мышечной массы" class="tab-image">
+                    <img src="/static/images/rjir.png" alt="Набор мышечной массы" class="tab-image">
+
+                </div>
+            </div>
+        </div>
+
+        <footer>
+
+        </footer>
+    </div>
+</body>
+</html>
